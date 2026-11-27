@@ -38,11 +38,11 @@ https://youtu.be/HGw80UW-YKY
 
 ## Updated `aps-all-in-one-Task1.yaml` file used for Task 1
 
-
-
-
+https://github.com/han00163/CST8915_Lab8/blob/main/Deployment%20Files/aps-all-in-one.yaml
 
 
 
 ## Updated `admin-tasks.yaml` with both simulator image tags
+
+https://github.com/han00163/CST8915_Lab8/blob/main/Deployment%20Files/admin-tasks.yaml
 
